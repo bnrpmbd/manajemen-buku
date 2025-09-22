@@ -57,7 +57,7 @@ php artisan serve
 ### 🏠 Dashboard / Beranda
 Dashboard utama menampilkan statistik koleksi buku dan form pencarian yang powerful.
 
-<!-- ![Dashboard](public/images/screenshots/dashboard.png) -->
+![Dashboard](public/images/screenshots/dashboard.png)
 ```
 📊 Statistik: Total Buku | Penulis Unik | Rentang Tahun
 🔍 Search: Form pencarian dengan filter dan sorting
@@ -67,7 +67,7 @@ Dashboard utama menampilkan statistik koleksi buku dan form pencarian yang power
 ### 📋 Daftar Buku
 Tampilan grid card yang menampilkan semua buku dengan informasi lengkap.
 
-<!-- ![Book List](public/images/screenshots/book-list.png) -->
+![Book List](public/images/screenshots/book-list.png)
 ```
 📖 Card Layout: Judul, Penulis, ISBN, Tahun Terbit
 ⚡ Actions: View, Edit, Delete untuk setiap buku
@@ -77,7 +77,7 @@ Tampilan grid card yang menampilkan semua buku dengan informasi lengkap.
 ### ➕ Tambah Buku
 Form untuk menambahkan buku baru dengan validasi lengkap.
 
-<!-- ![Add Book](public/images/screenshots/add-book.png) -->
+![Add Book](public/images/screenshots/add-book.png)
 ```
 📝 Form Fields: Judul, Penulis, ISBN, Tahun, Deskripsi
 ✅ Validation: Real-time validation dengan error messages
@@ -87,7 +87,7 @@ Form untuk menambahkan buku baru dengan validasi lengkap.
 ### ✏️ Edit Buku
 Form untuk mengedit informasi buku yang sudah ada.
 
-<!-- ![Edit Book](public/images/screenshots/edit-book.png) -->
+![Edit Book](public/images/screenshots/edit-book.png)
 ```
 📖 Pre-filled: Form sudah terisi dengan data existing
 🔄 Update: Memperbarui data tanpa menambah entry baru
@@ -97,7 +97,7 @@ Form untuk mengedit informasi buku yang sudah ada.
 ### 👁️ Detail Buku
 Halaman detail yang menampilkan informasi lengkap sebuah buku.
 
-<!-- ![Book Detail](public/images/screenshots/book-detail.png) -->
+![Book Detail](public/images/screenshots/book-detail.png)
 ```
 📚 Complete Info: Semua informasi buku secara detail
 🎯 Actions: Edit dan Delete dengan konfirmasi
@@ -107,7 +107,7 @@ Halaman detail yang menampilkan informasi lengkap sebuah buku.
 ### 🔍 Hasil Pencarian
 Tampilan hasil pencarian dengan highlight dan filter options.
 
-<!-- ![Search Results](public/images/screenshots/search-results.png) -->
+![Search Results](public/images/screenshots/search-results.png)
 ```
 🎯 Filtered Results: Hasil pencarian yang relevan
 🔄 Sort Options: Berbagai opsi pengurutan
